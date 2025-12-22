@@ -85,7 +85,7 @@ This structure enables **true run-to-failure analysis**, provided temporal order
 This project was developed and executed in a **reproducible Conda-based Python environment**.  
 All experiments were run locally with GPU acceleration where available.
 
-### 1 Python Environment
+### 1. Python Environment
 
 - Python: **3.11**
 - Environment manager: **Conda**
@@ -104,7 +104,7 @@ pip install numpy pandas matplotlib seaborn scikit-learn tqdm
 pip install torch torchvision torchaudio
 ```
 
-### 2 Hardware
+### 2. Hardware
 - CPU: Multi-core processor
 - RAM: ≥ 16 GB recommended
 - GPU: Optional (CUDA-enabled GPU improves training speed)
@@ -114,7 +114,7 @@ pip install torch torchvision torchaudio
 
 ## Project Structure & Execution
 
-### 1 Repository Structure
+### 1. Repository Structure
 ```
 ├── data/
 │ ├── raw/ # Raw FEMTO CSV files (downloaded from NASA)
@@ -136,7 +136,7 @@ pip install torch torchvision torchaudio
 
 ---
 
-### 5.2 Execution Order
+### 2. Execution Order
 
 The project is run in the following order:
 
@@ -180,10 +180,10 @@ This trains and evaluates the baseline CNN for absolute HI prediction.
 Preprocessing is handled by: [src/preprocessing/preprocess_and_dataset.py](https://github.com/samuel-olaleye/rul-prediction-signalprocessing-deeplearning/blob/main/src/preprocessing/preprocess_and_dataset.py)
 
 
-### 1 Design Principles
+### 1. Design Principles
 
 - No normalization during preprocessing  
-- No shuffling of data  
+- No shuffling of data to preserve data degradation 
 - All labels derived **deterministically**  
 - Clear separation between preprocessing and training  
 
@@ -191,7 +191,7 @@ This ensures reproducibility and avoids leakage or implicit assumptions.
 
 ---
 
-### 2 Signal Processing
+### 2. Signal Processing
 
 For each CSV file:
 
@@ -210,7 +210,7 @@ For each CSV file:
 
 ---
 
-### 3 Feature Storage
+### 3. Feature Storage
 
 - Each CSV → one `.npy` feature file  
 - Directory structure mirrors the raw data  
@@ -270,7 +270,7 @@ This notebook:
 Baseline modeling is implemented in: [notebooks/01-baseline-model.ipynb](https://github.com/samuel-olaleye/rul-prediction-signalprocessing-deeplearning/blob/main/notebooks/01-baseline-model.ipynb)
 
 
-### 1 Learning Target
+### 1. Learning Target
 
 The baseline model predicts: `Absolute Health Index (HI) ∈ [0, 1]`
 
@@ -283,7 +283,7 @@ Reason for this choice:
 
 ---
 
-### 2 Temporal Modeling
+### 2. Temporal Modeling
 
 - Sliding windows of length **T = 10**
 - Each sample contains **T consecutive FFT frames**
@@ -291,7 +291,7 @@ Reason for this choice:
 
 ---
 
-### 3 Model Architecture
+### 3. Model Architecture
 
 - 1D CNN over concatenated temporal–frequency features
 - Convolution → pooling → global aggregation
@@ -348,31 +348,31 @@ This is only a **reference baseline**, establishing:
 
 The following improvements are planned and justified:
 
-### 1 ΔHI (Health Index Change) Learning
+### 1. ΔHI (Health Index Change) Learning
 
 - Predict change in HI instead of absolute HI
 - Emphasizes degradation rate
 - Reduces cumulative bias
 
-### 2 Temporal Models
+### 2. Temporal Models
 
 - Temporal Convolutional Networks (TCN)
 - LSTM / GRU comparisons
 - Longer temporal receptive fields
 
-### 3 Feature Augmentation
+### 3. Feature Augmentation
 
 - Time-domain statistics
 - Multi-resolution FFT
 - Optional wavelet transforms
 
-### 4 RUL Reconstruction
+### 4. RUL Reconstruction
 
 - Integrate ΔHI predictions to estimate failure time
 - Bearing-wise extrapolation
 - Compare against true RUL
 
-### 5 Evaluation Enhancements
+### 5. Evaluation Enhancements
 
 - Bearing-level error metrics
 - Failure-time prediction error
