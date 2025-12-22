@@ -9,8 +9,9 @@ __pycache__/
 
 
 # Data
-data/raw
-data/processed
+data/raw/*
+data/processed/*
+data/processed/femto_features/*
 results/
 experiments/*/checkpoints/
 notebooks/data
@@ -23,7 +24,3 @@ env/
 
 # Logs
 *.log
-
-
-# Mac
-.DS_Store
