@@ -96,8 +96,8 @@ A dedicated Conda environment is recommended.
 #### Create environment
 
 ```bash
-conda create -n rul-prediction python=3.11
-conda activate rul-prediction
+conda create -n rul_prediction python=3.11
+conda activate rul_prediction
 
 # Install core dependencies
 pip install numpy pandas matplotlib seaborn scikit-learn tqdm
