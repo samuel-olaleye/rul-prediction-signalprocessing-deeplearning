@@ -1,0 +1,20 @@
+{
+  "run_name": "baseline_01_20251215_162216",
+  "use_sampled_manifest": false,
+  "manifest_path": "c:\\Users\\olale\\Documents\\ML\\research\\rul-prediction-signalprocessing-deeplearning\\data\\processed\\femto_features\\manifest.csv",
+  "feature_mean": "c:\\Users\\olale\\Documents\\ML\\research\\rul-prediction-signalprocessing-deeplearning\\data\\processed\\femto_features\\feature_mean.npy",
+  "feature_std": "c:\\Users\\olale\\Documents\\ML\\research\\rul-prediction-signalprocessing-deeplearning\\data\\processed\\femto_features\\feature_std.npy",
+  "seed": 42,
+  "n_epochs": 30,
+  "batch_size": 8,
+  "accumulation_steps": 2,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "num_workers": 4,
+  "device": "cuda",
+  "use_amp": true,
+  "early_stop_patience": 10,
+  "checkpoint_every": 1,
+  "save_best": true,
+  "grouped_shuffle": true
+}

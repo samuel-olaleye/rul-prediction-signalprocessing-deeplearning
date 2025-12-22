@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# Data
+data/raw
+data/processed
+results/
+experiments/*/checkpoints/
+notebooks/data
+
+
+# Environments
+env/
+.venv/
+
+
+# Logs
+*.log
+
+
+# Mac
+.DS_Store

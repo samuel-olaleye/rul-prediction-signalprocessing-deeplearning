@@ -1,0 +1,28 @@
+{
+  "run_name": "baseline_01_20251209_140312",
+  "timestamp": "2025-12-09T15:39:00.275949",
+  "config": {
+    "run_name": "baseline_01_20251209_140312",
+    "use_sampled_manifest": true,
+    "manifest_path": "c:\\Users\\olale\\Documents\\ML\\research\\rul-prediction-signalprocessing-deeplearning\\data\\processed\\femto_features\\manifest_sampled.csv",
+    "feature_mean": "c:\\Users\\olale\\Documents\\ML\\research\\rul-prediction-signalprocessing-deeplearning\\data\\processed\\femto_features\\feature_mean.npy",
+    "feature_std": "c:\\Users\\olale\\Documents\\ML\\research\\rul-prediction-signalprocessing-deeplearning\\data\\processed\\femto_features\\feature_std.npy",
+    "seed": 42,
+    "n_epochs": 30,
+    "batch_size": 8,
+    "accumulation_steps": 2,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "num_workers": 4,
+    "device": "cuda",
+    "use_amp": true,
+    "early_stop_patience": 7,
+    "checkpoint_every": 1,
+    "save_best": true,
+    "grouped_shuffle": true
+  },
+  "best_val_mae": 237.90120746432493,
+  "n_train": 6177,
+  "n_val": 911,
+  "manifest_used": "c:\\Users\\olale\\Documents\\ML\\research\\rul-prediction-signalprocessing-deeplearning\\data\\processed\\femto_features\\manifest_sampled.csv"
+}
