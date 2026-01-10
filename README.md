@@ -5,7 +5,7 @@
 
 ## Project Overview
 
-This project investigates **data-driven Remaining Useful Life (RUL) prediction** for rolling-element bearings using vibration signals and deep learning. The work follows a **physics-respecting, reproducible pipeline**, starting from raw vibration measurements and progressing through signal processing, feature extraction, health index (HI) construction, and baseline deep learning models.
+This project investigates data-driven Remaining Useful Life (RUL) prediction for rolling element bearings using vibration signals and deep learning. The work follows a physics-respecting, reproducible pipeline, starting from raw vibration measurements and progressing through signal processing, feature extraction, health index (HI) construction, and baseline deep learning models.
 
 The objective is **not** to train a black-box model that maximizes metrics prematurely, but to:
 
@@ -13,13 +13,13 @@ The objective is **not** to train a black-box model that maximizes metrics prema
 - Ensure **bearing-wise generalization** (no data leakage)  
 - Build **interpretable, defensible baselines** before introducing more advanced temporal models  
 
-At its current stage, this repository represents a **solid research baseline**, suitable for academic supervision, with clearly identified limitations and justified next steps.
+At its current stage, this repository represents a solid research baseline, suitable for academic supervision, with clearly identified limitations and justified next steps.
 
 ---
 
 ## Problem Statement
 
-Rolling-element bearings are critical components in rotating machinery. Their degradation is **progressive** and often detectable in vibration signals long before catastrophic failure.
+Rolling-element bearings are critical components in rotating machinery. Their degradation is progressive and often detectable in vibration signals long before catastrophic failure.
 
 **Problem formulation:**
 
@@ -49,9 +49,9 @@ The dataset used is the **FEMTO Bearing Dataset**, hosted by NASA’s Prognostic
 ### Description
 
 - Accelerated life testing of multiple bearings  
-- Bearings are run under **constant operating conditions** until failure  
+- Bearings are run under constant operating conditions until failure  
 - Vibration signals recorded at fixed intervals  
-- Each bearing constitutes a **complete degradation trajectory**
+- Each bearing constitutes a complete degradation trajectory
 
 **Key characteristics:**
 
